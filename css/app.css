@@ -1,4 +1,8 @@
 /* BASICS */
+:root {
+  --sheet-gutter: clamp(0.5rem, 2vw, 1.25rem);
+}
+
 @media (prefers-color-scheme: light) {
   :root {
     --grey: #b7b7b7;
@@ -157,6 +161,7 @@ button.remove:disabled {
 
 /* FORM ELEMENTS */
 fieldset {
+  position: relative;
   margin: 0;
   padding: 0 0.5rem 0.5rem;
   border: 0;
@@ -388,7 +393,7 @@ input[type="file"]:is(:hover, :focus, :active)::file-selector-button {
 
 .wrapper {
   margin: 0 auto;
-  max-width: 38rem;
+  width: min(38rem, 100% - 2 * var(--sheet-gutter));
 }
 
 .logo {
@@ -465,20 +470,30 @@ input[type="file"]:is(:hover, :focus, :active)::file-selector-button {
 
 /* MAIN LAYOUT */
 .app {
-  width: 100dvw;
+  --sheet-max-width: 100rem;
+  box-sizing: border-box;
+  width: 100%;
   height: 100dvh;
-  scroll-snap-type: y mandatory;
+  padding: var(--sheet-gutter);
+  scroll-padding-block: var(--sheet-gutter);
+  scroll-snap-type: y proximity;
   overflow: auto;
 }
 
 .page {
+  box-sizing: border-box;
   width: 100%;
-  height: 100vh;
+  max-width: var(--sheet-max-width);
+  min-height: 48rem;
+  height: calc(100dvh - 2 * var(--sheet-gutter));
+  margin-inline: auto;
   scroll-snap-align: start;
+  border: 1px solid var(--lightgrey);
   background-color: var(--contrast);
-  @supports (height: 100dvh) {
-    height: 100dvh;
-  }
+}
+
+.page + .page {
+  margin-block-start: var(--sheet-gutter);
 }
 
 .page > * {
@@ -799,6 +814,15 @@ table.layout-fixed {
   white-space: nowrap;
 }
 
+.skills .basic th:first-child {
+  width: 46%;
+}
+
+.skills .basic .hl-wrapper-name {
+  white-space: normal;
+  hyphens: auto;
+}
+
 /* Talents */
 .talents {
   grid-area: talents;
@@ -1097,6 +1121,10 @@ table.layout-fixed {
   grid-area: weapons;
 }
 
+:is(.armour, .weapons) th {
+  hyphens: auto;
+}
+
 /* Spells */
 .spells {
   position: relative;
@@ -1185,13 +1213,16 @@ table.layout-fixed {
 }
 
 .open-modal {
-  top: 0;
-  right: 0;
+  position: fixed;
+  top: calc(var(--sheet-gutter) + 0.5rem);
+  right: max(
+    var(--sheet-gutter) + 1.25rem,
+    (100% - var(--sheet-max-width)) / 2 + 1.25rem
+  );
   padding: 0.25rem;
   background-color: var(--bgcolor);
-  border-left: 1px solid var(--contrast);
-  border-bottom: 1px solid var(--contrast);
-  border-bottom-left-radius: 0.5rem;
+  border: 1px solid var(--contrast);
+  border-radius: 0.375rem;
 }
 
 .data-button {
@@ -1207,14 +1238,19 @@ table.layout-fixed {
   flex: 1 1 45%;
 }
 
-@media (max-width: 64em) {
+@media (max-width: 72em) {
   .app {
     height: auto;
     scroll-snap-type: none;
   }
   .page {
+    min-height: 0;
     height: auto;
     scroll-snap-align: none;
+  }
+  .open-modal {
+    position: absolute;
+    right: calc(var(--sheet-gutter) + 0.5rem);
   }
   .first {
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
@@ -1232,7 +1268,6 @@ table.layout-fixed {
       "talents talents talents party party party";
   }
   .second {
-    border-top: 0.125rem solid var(--contrast);
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
     grid-template-rows: 1fr 0.75fr 1.25fr 1.25fr 1fr 1fr 1fr 1fr 1fr;
     grid-auto-flow: column;
@@ -1271,7 +1306,6 @@ table.layout-fixed {
       "party party party";
   }
   .second {
-    border: none;
     grid-template-columns: 1fr 1fr 1fr;
     grid-template-rows: auto auto auto auto auto auto auto auto;
     grid-auto-flow: column;
@@ -1307,6 +1341,10 @@ table.layout-fixed {
   .points-wrapper {
     flex-direction: column;
     gap: 0;
+  }
+
+  .weapons th.narrow:not(.actions) {
+    width: auto;
   }
 
   .modal {
