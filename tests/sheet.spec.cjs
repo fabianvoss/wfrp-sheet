@@ -1,28 +1,35 @@
 // @ts-check
 const { test, expect } = require('@playwright/test');
 
-for (const width of [320, 390, 1180]) {
+for (const [width, gutter] of [[320, 8], [390, 8], [1025, 0], [1180, 0]]) {
   test(`keeps both German sheet pages inside the viewport at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 800 });
     await page.goto('./wfrp-sheet/de/');
     await page.evaluate(() => document.fonts.ready);
 
     const layout = await page.locator('.app').evaluate(app => {
-      const { left, right } = app.getBoundingClientRect();
-      const pageMargins = [...app.querySelectorAll('.page')].map(sheetPage => {
-        const bounds = sheetPage.getBoundingClientRect();
-        return [bounds.left - left, right - bounds.right];
-      });
+      const { left } = app.getBoundingClientRect();
+      const right = left + app.clientWidth;
+      const sheetPages = [...app.querySelectorAll('.page')];
       return {
         horizontalOverflow: app.scrollWidth - app.clientWidth,
-        pageMargins: pageMargins.flat(),
+        pageMargins: sheetPages.flatMap(sheetPage => {
+          const bounds = sheetPage.getBoundingClientRect();
+          return [bounds.left - left, right - bounds.right];
+        }),
+        pageHeights: sheetPages.map(sheetPage => sheetPage.clientHeight),
         settingsRightMargin: right - app.querySelector('.open-modal').getBoundingClientRect().right,
       };
     });
 
     expect(layout.horizontalOverflow).toBe(0);
-    expect(Math.min(...layout.pageMargins)).toBeGreaterThanOrEqual(8);
-    expect(layout.settingsRightMargin).toBeGreaterThanOrEqual(8);
+    expect(layout.pageMargins).toEqual([gutter, gutter, gutter, gutter]);
+    expect(layout.settingsRightMargin).toBe(gutter);
+    if (gutter === 0) {
+      expect(layout.pageHeights).toEqual([800, 800]);
+      await page.locator('.app').evaluate(app => app.scrollTo(0, app.clientHeight));
+      await expect(page.getByRole('button', { name: 'Einstellungen öffnen' })).toBeInViewport();
+    }
   });
 }
 

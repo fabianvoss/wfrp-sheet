@@ -1,6 +1,6 @@
 /* BASICS */
 :root {
-  --sheet-gutter: clamp(0.5rem, 2vw, 1.25rem);
+  --mobile-gutter: 0.5rem;
 }
 
 @media (prefers-color-scheme: light) {
@@ -393,7 +393,7 @@ input[type="file"]:is(:hover, :focus, :active)::file-selector-button {
 
 .wrapper {
   margin: 0 auto;
-  width: min(38rem, 100% - 2 * var(--sheet-gutter));
+  width: min(38rem, 100% - 2 * var(--mobile-gutter));
 }
 
 .logo {
@@ -470,30 +470,19 @@ input[type="file"]:is(:hover, :focus, :active)::file-selector-button {
 
 /* MAIN LAYOUT */
 .app {
-  --sheet-max-width: 100rem;
   box-sizing: border-box;
   width: 100%;
   height: 100dvh;
-  padding: var(--sheet-gutter);
-  scroll-padding-block: var(--sheet-gutter);
-  scroll-snap-type: y proximity;
+  scroll-snap-type: y mandatory;
   overflow: auto;
 }
 
 .page {
   box-sizing: border-box;
   width: 100%;
-  max-width: var(--sheet-max-width);
-  min-height: 48rem;
-  height: calc(100dvh - 2 * var(--sheet-gutter));
-  margin-inline: auto;
+  height: 100dvh;
   scroll-snap-align: start;
-  border: 1px solid var(--lightgrey);
   background-color: var(--contrast);
-}
-
-.page + .page {
-  margin-block-start: var(--sheet-gutter);
 }
 
 .page > * {
@@ -1213,16 +1202,20 @@ table.layout-fixed {
 }
 
 .open-modal {
-  position: fixed;
-  top: calc(var(--sheet-gutter) + 0.5rem);
-  right: max(
-    var(--sheet-gutter) + 1.25rem,
-    (100% - var(--sheet-max-width)) / 2 + 1.25rem
-  );
-  padding: 0.25rem;
+  --settings-size: 2rem;
+  position: sticky;
+  inset-block-start: 0;
+  display: grid;
+  place-items: center;
+  inline-size: var(--settings-size);
+  block-size: var(--settings-size);
+  margin-inline-start: auto;
+  margin-block-end: calc(-1 * var(--settings-size));
+  padding: 0;
   background-color: var(--bgcolor);
-  border: 1px solid var(--contrast);
-  border-radius: 0.375rem;
+  border-inline-start: 1px solid var(--contrast);
+  border-block-end: 1px solid var(--contrast);
+  border-end-start-radius: 0.5rem;
 }
 
 .data-button {
@@ -1238,19 +1231,23 @@ table.layout-fixed {
   flex: 1 1 45%;
 }
 
-@media (max-width: 72em) {
+@media (64em < width <= 72em) {
+  .charac table.left-aligned tbody :is(th, td:first-child) {
+    white-space: normal;
+  }
+  .charac table :is(input:not([type="checkbox"]), output) {
+    min-width: 1rem;
+  }
+}
+
+@media (max-width: 64em) {
   .app {
     height: auto;
     scroll-snap-type: none;
   }
   .page {
-    min-height: 0;
     height: auto;
     scroll-snap-align: none;
-  }
-  .open-modal {
-    position: absolute;
-    right: calc(var(--sheet-gutter) + 0.5rem);
   }
   .first {
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
@@ -1268,6 +1265,7 @@ table.layout-fixed {
       "talents talents talents party party party";
   }
   .second {
+    border-block-start: 0.125rem solid var(--contrast);
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
     grid-template-rows: 1fr 0.75fr 1.25fr 1.25fr 1fr 1fr 1fr 1fr 1fr;
     grid-auto-flow: column;
@@ -1285,6 +1283,18 @@ table.layout-fixed {
 }
 
 @media (max-width: 48em) {
+  .app {
+    padding: var(--mobile-gutter);
+  }
+
+  .page {
+    border: 1px solid var(--lightgrey);
+  }
+
+  .page + .page {
+    margin-block-start: var(--mobile-gutter);
+  }
+
   .first,
   .second,
   .info,
