@@ -2,6 +2,7 @@ export default {
   title: {
     fr: "Feuille de personnage Warhammer Fantasy Role Play",
     en: "Warhammer Fantasy Role Play&apos;s character sheet",
+    de: "Warhammer Fantasy Roleplay – Charakterbogen",
     ru: "Лист персонажа Warhammer Fantasy Role Play",
     pl: "Warhammer Fantasy Role Play: Karta Postaci",
     es: "Hoja de Personaje de Warhammer Fantasy Role Play",
@@ -10,6 +11,7 @@ export default {
   desc: {
     fr: "Un outil en ligne pour gérer votre fiche de personnage pour le jeu de rôle Warhammer Fantasy Role Play",
     en: "An online tool to help you manage your Warhammer Fantasy Role Play game&apos;s character sheet",
+    de: "Digitaler Charakterbogen für die 4. Edition des Warhammer Fantasy-Rollenspiels",
     ru: "Онлайн инструмент для игры Warhammer Fantasy Role Play, который поможет в создании и редактировании листа персонажа",
     pl: "Narzędzie online do zarządzania kartą postaci w Warhammer Fantasy Role Play",
     es: "Una herramienta online para gestionar tu hoja de personaje para el juego de rol Warhammer Fantasy Role Play",
@@ -18,6 +20,7 @@ export default {
   h1: {
     fr: "Feuille de personnage",
     en: "Character sheet",
+    de: "Charakterbogen",
     ru: "Лист персонажа",
     pl: "Karta Postaci",
     es: "Hoja de Personaje",
@@ -27,6 +30,7 @@ export default {
     title: {
       fr: "Actions",
       en: "Actions",
+      de: "Aktionen",
       ru: "Действия",
       pl: "Akcje",
       es: "Acciones",
@@ -35,6 +39,7 @@ export default {
     delete: {
       fr: "Supprimer",
       en: "Delete",
+      de: "Eintrag löschen",
       ru: "Удалить",
       pl: "Usuń",
       es: "Eliminar",
@@ -45,6 +50,7 @@ export default {
     title: {
       fr: "Informations du personnage",
       en: "Character&apos;s personal informations",
+      de: "Angaben zur Spielfigur",
       ru: "Данные персонажа",
       pl: "Informacje o postaci",
       es: "Información Personal del Personaje",
@@ -53,6 +59,7 @@ export default {
     name: {
       fr: "Nom",
       en: "Name",
+      de: "Name",
       ru: "Имя",
       pl: "Imię",
       es: "Nombre",
@@ -61,6 +68,7 @@ export default {
     species: {
       fr: "Race",
       en: "Species",
+      de: "Volk",
       ru: "Раса",
       pl: "Rasa",
       es: "Especie",
@@ -70,6 +78,7 @@ export default {
       human: {
         fr: "Humain",
         en: "Human",
+        de: "Mensch",
         ru: "Человек",
         pl: "Człowiek",
         es: "Humano",
@@ -78,6 +87,7 @@ export default {
       halfling: {
         fr: "Halfling",
         en: "Halfling",
+        de: "Halbling",
         ru: "Полурослик",
         pl: "Niziołek",
         es: "Mediano",
@@ -86,6 +96,7 @@ export default {
       dwarf: {
         fr: "Nain",
         en: "Dwarf",
+        de: "Zwerg",
         ru: "Гном",
         pl: "Krasnolud",
         es: "Enano",
@@ -94,6 +105,7 @@ export default {
       highElf: {
         fr: "Haut elfe",
         en: "High Elf",
+        de: "Hochelf",
         ru: "Высший Эльф",
         pl: "Wysoki Elf",
         es: "Alto Elfo",
@@ -102,6 +114,7 @@ export default {
       woodElf: {
         fr: "Elfe sylvain",
         en: "Wood Elf",
+        de: "Waldelf",
         ru: "Лесной Эльф",
         pl: "Leśny Elf",
         es: "Elfo Silvano",
@@ -110,6 +123,7 @@ export default {
       ogre: {
         fr: "Ogre",
         en: "Ogre",
+        de: "Oger",
         ru: "Огр",
         pl: "Ogr",
         es: "Ogro",
@@ -118,6 +132,7 @@ export default {
       gnome: {
         fr: "Gnome",
         en: "Gnome",
+        de: "Gnom",
         ru: "Карлик",
         pl: "Gnom",
         es: "Gnomo",
@@ -127,6 +142,7 @@ export default {
     class: {
       fr: "Classe",
       en: "Class",
+      de: "Klasse",
       ru: "Класс",
       pl: "Klasa",
       es: "Clase",
@@ -135,6 +151,7 @@ export default {
     career: {
       fr: "Carrière",
       en: "Career",
+      de: "Karriere",
       ru: "Карьера",
       pl: "Profesja",
       es: "Carrera",
@@ -143,6 +160,7 @@ export default {
     careerTier: {
       fr: "Niveau de carrière",
       en: "Career Tier",
+      de: "Karrierestufe",
       ru: "Ступень карьеры",
       pl: "Poziom profesji",
       es: "Nivel de Carrera",
@@ -151,6 +169,7 @@ export default {
     careerPath: {
       fr: "Schéma de carrière",
       en: "Career Path",
+      de: "Karriereweg",
       ru: "Карьерный путь",
       pl: "Ścieżka profesji",
       es: "Itinerario de Carrera",
@@ -159,6 +178,7 @@ export default {
     status: {
       fr: "Statut",
       en: "Status",
+      de: "Status",
       ru: "Статус",
       pl: "Status",
       es: "Estatus",
@@ -167,6 +187,7 @@ export default {
     age: {
       fr: "Âge",
       en: "Age",
+      de: "Alter",
       ru: "Возраст",
       pl: "Wiek",
       es: "Edad",
@@ -175,6 +196,7 @@ export default {
     height: {
       fr: "Taille",
       en: "Height",
+      de: "Körpergröße",
       ru: "Рост",
       pl: "Wzrost",
       es: "Altura",
@@ -183,6 +205,7 @@ export default {
     hair: {
       fr: "Cheveux",
       en: "Hair",
+      de: "Haare",
       ru: "Волосы",
       pl: "Włosy",
       es: "Cabello",
@@ -191,6 +214,7 @@ export default {
     eyes: {
       fr: "Yeux",
       en: "Eyes",
+      de: "Augen",
       ru: "Глаза",
       pl: "Oczy",
       es: "Ojos",
@@ -201,6 +225,7 @@ export default {
     title: {
       fr: "Caratéristiques",
       en: "Characteristics",
+      de: "Spielwerte",
       ru: "Характеристики",
       pl: "Cechy",
       es: "Características",
@@ -209,6 +234,7 @@ export default {
     highlight: {
       fr: "Surligner cette caratéristique",
       en: "Highlight this characteristic",
+      de: "Diesen Spielwert hervorheben",
       ru: "Подсветить характеристику",
       pl: "Podświetl tą cechę",
       es: "Resaltar esta característica",
@@ -218,6 +244,7 @@ export default {
       full: {
         fr: "Corps à corps",
         en: "Weapon Skill",
+        de: "Kampfgeschick",
         ru: "Ближний бой",
         pl: "Walka Wręcz",
         es: "Habilidad de Armas",
@@ -226,6 +253,7 @@ export default {
       abbr: {
         fr: "CC",
         en: "WS",
+        de: "KG",
         ru: "ББ",
         pl: "WW",
         es: "HA",
@@ -236,6 +264,7 @@ export default {
       full: {
         fr: "Capacité de tir",
         en: "Ballistic Skill",
+        de: "Ballistische Fertigkeit",
         ru: "Дистанционный бой",
         pl: "Umiejętności Strzeleckie",
         es: "Habilidad de Proyectiles",
@@ -244,6 +273,7 @@ export default {
       abbr: {
         fr: "CT",
         en: "BS",
+        de: "BF",
         ru: "ДБ",
         pl: "US",
         es: "HP",
@@ -254,6 +284,7 @@ export default {
       full: {
         fr: "Force",
         en: "Strength",
+        de: "Stärke",
         ru: "Сила",
         pl: "Siła",
         es: "Fuerza",
@@ -262,6 +293,7 @@ export default {
       abbr: {
         fr: "F",
         en: "S",
+        de: "ST",
         ru: "С",
         pl: "S",
         es: "F",
@@ -272,6 +304,7 @@ export default {
       full: {
         fr: "Endurance",
         en: "Toughness",
+        de: "Widerstand",
         ru: "Выносливость",
         pl: "Wytrzymałość",
         es: "Resistencia",
@@ -280,6 +313,7 @@ export default {
       abbr: {
         fr: "E",
         en: "T",
+        de: "WI",
         ru: "В",
         pl: "Wt",
         es: "R",
@@ -290,6 +324,7 @@ export default {
       full: {
         fr: "Initiative",
         en: "Initiative",
+        de: "Initiative",
         ru: "Инициатива",
         pl: "Inicjatywa",
         es: "Iniciativa",
@@ -298,6 +333,7 @@ export default {
       abbr: {
         fr: "I",
         en: "I",
+        de: "I",
         ru: "И",
         pl: "I",
         es: "Ini",
@@ -308,6 +344,7 @@ export default {
       full: {
         fr: "Agilité",
         en: "Agility",
+        de: "Gewandtheit",
         ru: "Проворство",
         pl: "Zwinność",
         es: "Agilidad",
@@ -316,6 +353,7 @@ export default {
       abbr: {
         fr: "Ag",
         en: "Ag",
+        de: "GW",
         ru: "Пр",
         pl: "Zw",
         es: "A",
@@ -326,6 +364,7 @@ export default {
       full: {
         fr: "Dextérité",
         en: "Dexterity",
+        de: "Geschicklichkeit",
         ru: "Ловкость",
         pl: "Zręczność",
         es: "Destreza",
@@ -334,6 +373,7 @@ export default {
       abbr: {
         fr: "Dex",
         en: "Dex",
+        de: "GS",
         ru: "Л",
         pl: "Zr",
         es: "De",
@@ -344,6 +384,7 @@ export default {
       full: {
         fr: "Intelligence",
         en: "Intelligence",
+        de: "Intelligenz",
         ru: "Интеллект",
         pl: "Inteligencja",
         es: "Inteligencia",
@@ -352,6 +393,7 @@ export default {
       abbr: {
         fr: "Int",
         en: "Int",
+        de: "IN",
         ru: "Инт",
         pl: "Int",
         es: "I",
@@ -362,6 +404,7 @@ export default {
       full: {
         fr: "Force mentale",
         en: "Will Power",
+        de: "Willenskraft",
         ru: "Сила воли",
         pl: "Siła Woli",
         es: "Voluntad",
@@ -370,6 +413,7 @@ export default {
       abbr: {
         fr: "FM",
         en: "WP",
+        de: "WK",
         ru: "СВ",
         pl: "SW",
         es: "V",
@@ -380,6 +424,7 @@ export default {
       full: {
         fr: "Social",
         en: "Fellowship",
+        de: "Charisma",
         ru: "Харизма",
         pl: "Ogłada",
         es: "Empatía",
@@ -388,6 +433,7 @@ export default {
       abbr: {
         fr: "Soc",
         en: "Fel",
+        de: "CH",
         ru: "Х",
         pl: "Ogd",
         es: "E",
@@ -397,6 +443,7 @@ export default {
     initial: {
       fr: "Initiales",
       en: "Initial",
+      de: "Anfangswert",
       ru: "Начальное значение",
       pl: "Początkowa",
       es: "Inicial",
@@ -405,6 +452,7 @@ export default {
     advances: {
       fr: "Augmentation",
       en: "Advances",
+      de: "Steigerungen",
       ru: "Шаги развития",
       pl: "Rozwinięcia",
       es: "Avances",
@@ -413,6 +461,7 @@ export default {
     current: {
       fr: "Courantes",
       en: "Current",
+      de: "Aktueller Wert",
       ru: "Текущее значение",
       pl: "Aktualna",
       es: "Actual",
@@ -424,6 +473,7 @@ export default {
       title: {
         fr: "Destin",
         en: "Fate",
+        de: "Schicksal",
         ru: "Судьба",
         pl: "Przeznaczenie",
         es: "Destino",
@@ -432,6 +482,7 @@ export default {
       availablePoints: {
         fr: "Points de destin disponibles",
         en: "Available fate points",
+        de: "Verfügbare Schicksalspunkte",
         ru: "Доступные очки судьбы",
         pl: "Dostępne punkty przeznaczenie",
         es: "Puntos de Destino disponibles",
@@ -440,6 +491,7 @@ export default {
       totalPoints: {
         fr: "Points de destin total",
         en: "Total fate points",
+        de: "Gesamte Schicksalspunkte",
         ru: "Всего очков судьбы",
         pl: "Maksymalne punkty przeznaczenia",
         es: "Puntos de Destino totales",
@@ -450,6 +502,7 @@ export default {
       title: {
         fr: "Chance",
         en: "Fortune",
+        de: "Glück",
         ru: "Удача",
         pl: "Szczęście",
         es: "Fortuna",
@@ -458,6 +511,7 @@ export default {
       availablePoints: {
         fr: "Points de chance disponibles",
         en: "Available fortune points",
+        de: "Verfügbare Glückspunkte",
         ru: "Доступные очки удачи",
         pl: "Dostępne punkty szczęścia",
         es: "Puntos de Fortuna disponibles",
@@ -466,6 +520,7 @@ export default {
       totalPoints: {
         fr: "Points de chance total",
         en: "Total fortune points",
+        de: "Gesamte Glückspunkte",
         ru: "Всего очков удачи",
         pl: "Maksymalne punkty szczęścia",
         es: "Puntos de Fortuna totales",
@@ -476,6 +531,7 @@ export default {
       title: {
         fr: "Résilience",
         en: "Resilience",
+        de: "Zähigkeit",
         ru: "Упорство",
         pl: "Bohater",
         es: "Resiliencia",
@@ -484,6 +540,7 @@ export default {
       abbr: {
         fr: "Rés.",
         en: "Resi.",
+        de: "Zäh.",
         ru: "Уп.",
         pl: "Boh.",
         es: "Resi.",
@@ -492,6 +549,7 @@ export default {
       availablePoints: {
         fr: "Points de résilience disponibles",
         en: "Available resilience points",
+        de: "Verfügbare Zähigkeitspunkte",
         ru: "Доступные очки упорства",
         pl: "Dostępne punkty bohatera",
         es: "Puntos de Resiliencia disponibles",
@@ -500,6 +558,7 @@ export default {
       totalPoints: {
         fr: "Points de résilience total",
         en: "Total resilience points",
+        de: "Gesamte Zähigkeitspunkte",
         ru: "Всего очков упорства",
         pl: "Maksymalne punkty bohatera",
         es: "Puntos de Resiliencia totales",
@@ -510,6 +569,7 @@ export default {
       title: {
         fr: "Détermination",
         en: "Resolve",
+        de: "Mut",
         ru: "Решимость",
         pl: "Determinacja",
         es: "Resolución",
@@ -518,6 +578,7 @@ export default {
       abbr: {
         fr: "Déter.",
         en: "Reso.",
+        de: "Mut",
         ru: "Реш.",
         pl: "Det.",
         es: "Reso.",
@@ -526,6 +587,7 @@ export default {
       availablePoints: {
         fr: "Points de détermination disponibles",
         en: "Available resolve points",
+        de: "Verfügbare Mutpunkte",
         ru: "Доступные очки решимости",
         pl: "Dostępne punkty determinacji",
         es: "Puntos de Resolución disponibles",
@@ -534,6 +596,7 @@ export default {
       totalPoints: {
         fr: "Points de détermination total",
         en: "Total resolve points",
+        de: "Gesamte Mutpunkte",
         ru: "Всего очков решимости",
         pl: "Maksymalne punkty determinacji",
         es: "Puntos de Resolución totales",
@@ -544,6 +607,7 @@ export default {
       title: {
         fr: "Motivation",
         en: "Motivation",
+        de: "Motivation",
         ru: "Мотивация",
         pl: "Motywacja",
         es: "Motivación",
@@ -552,6 +616,7 @@ export default {
       abbr: {
         fr: "Motiv.",
         en: "Motiv.",
+        de: "Motiv.",
         ru: "Мотив.",
         pl: "Motyw.",
         es: "Motiv.",
@@ -562,6 +627,7 @@ export default {
       title: {
         fr: "Expérience",
         en: "Experience",
+        de: "Erfahrung",
         ru: "Опыт",
         pl: "Doświadczenie",
         es: "Experiencia",
@@ -570,6 +636,7 @@ export default {
       current: {
         fr: "Actuelle",
         en: "Current",
+        de: "Aktuell",
         ru: "Запас",
         pl: "Aktualne",
         es: "Actual",
@@ -578,6 +645,7 @@ export default {
       currentAbbr: {
         fr: "Act.",
         en: "Cur.",
+        de: "Akt.",
         ru: "Запас",
         pl: "Akt.",
         es: "Act.",
@@ -586,6 +654,7 @@ export default {
       currentLabel: {
         fr: "Expérience à dépenser",
         en: "Experience to spend",
+        de: "Verfügbare Erfahrungspunkte",
         ru: "Непотраченные очки опыта",
         pl: "Doświadczenie do wydania",
         es: "Experiencia por gastar",
@@ -594,6 +663,7 @@ export default {
       spent: {
         fr: "Dépensée",
         en: "Spent",
+        de: "Ausgegeben",
         ru: "Потрачено",
         pl: "Wydane",
         es: "Gastada",
@@ -602,6 +672,7 @@ export default {
       spentAbbr: {
         fr: "Dép.",
         en: "Spe.",
+        de: "Ausg.",
         ru: "Траты",
         pl: "Wyd.",
         es: "Gas.",
@@ -610,6 +681,7 @@ export default {
       spentLabel: {
         fr: "Expérience dépensée",
         en: "Spent experience",
+        de: "Ausgegebene Erfahrungspunkte",
         ru: "Потрачено очков опыта",
         pl: "Wydane doświadczenie",
         es: "Experiencia gastada",
@@ -618,6 +690,7 @@ export default {
       total: {
         fr: "Totale",
         en: "Total",
+        de: "Gesamt",
         ru: "Всего очков опыта",
         pl: "Suma",
         es: "Total",
@@ -626,6 +699,7 @@ export default {
       totalAbbr: {
         fr: "Tot.",
         en: "Tot.",
+        de: "Ges.",
         ru: "Всего",
         pl: "Sum.",
         es: "Tot.",
@@ -637,6 +711,7 @@ export default {
     title: {
       fr: "Mouvement",
       en: "Movement",
+      de: "Bewegung",
       ru: "Перемещение",
       pl: "Szybkość",
       es: "Movimiento",
@@ -645,6 +720,7 @@ export default {
     walk: {
       fr: "Marche",
       en: "Walk",
+      de: "Gehen",
       ru: "Шаг",
       pl: "Chód",
       es: "Andar",
@@ -653,6 +729,7 @@ export default {
     run: {
       fr: "Course",
       en: "Run",
+      de: "Rennen",
       ru: "Бег",
       pl: "Bieg",
       es: "Correr",
@@ -663,6 +740,7 @@ export default {
     basicTitle: {
       fr: "Compétences de base",
       en: "Basic skills",
+      de: "Grundfähigkeiten",
       ru: "Общие навыки",
       pl: "Umiejętności podstawowe",
       es: "Habilidades Básicas",
@@ -671,6 +749,7 @@ export default {
     customTitle: {
       fr: "Compétences avancées",
       en: "Advanced skills",
+      de: "Gruppierte &amp; Ausbaufähigkeiten",
       ru: "Профессиональные навыки",
       pl: "Umiejętności zaawansowane",
       es: "Habilidades Avanzadas",
@@ -679,6 +758,7 @@ export default {
     name: {
       fr: "Nom",
       en: "Name",
+      de: "Name",
       ru: "Навык",
       pl: "Nazwa",
       es: "Nombre",
@@ -687,6 +767,7 @@ export default {
     charac: {
       fr: "Caractéristique",
       en: "Characteristic",
+      de: "Spielwert",
       ru: "Характеристика",
       pl: "Cecha",
       es: "Característica",
@@ -695,6 +776,7 @@ export default {
     characAbbr: {
       fr: "Carac.",
       en: "Charac.",
+      de: "Spw.",
       ru: "Хар.",
       pl: "Cecha",
       es: "Carac.",
@@ -703,6 +785,7 @@ export default {
     adv: {
       fr: "Augmentation",
       en: "Advance",
+      de: "Steigerungen",
       ru: "Шаги развития",
       pl: "Rozwinięcia",
       es: "Avance",
@@ -711,6 +794,7 @@ export default {
     advAbbr: {
       fr: "Aug.",
       en: "Adv.",
+      de: "Steig.",
       ru: "Шаги",
       pl: "Roz.",
       es: "Av.",
@@ -719,6 +803,7 @@ export default {
     skill: {
       fr: "Compétence",
       en: "Skill",
+      de: "Fähigkeitswert",
       ru: "Значение",
       pl: "Suma",
       es: "Habilidad",
@@ -727,6 +812,7 @@ export default {
     skillAbbr: {
       fr: "Comp.",
       en: "Skill",
+      de: "Wert",
       ru: "Знач.",
       pl: "Suma",
       es: "Habil.",
@@ -735,6 +821,7 @@ export default {
     highlight: {
       fr: "Surligner cette compétence",
       en: "Highlight this skill",
+      de: "Diese Fähigkeit hervorheben",
       ru: "Подсветить навык",
       pl: "Oznacz tą umiejętność",
       es: "Resaltar esta habilidad",
@@ -747,6 +834,7 @@ export default {
         label: {
           fr: "Art",
           en: "Art",
+          de: "Kunst",
           ru: "Искусство",
           pl: "Sztuka",
           es: "Arte",
@@ -759,6 +847,7 @@ export default {
         label: {
           fr: "Athlétisme",
           en: "Athletics",
+          de: "Athletik",
           ru: "Атлетика",
           pl: "Atletyka",
           es: "Atletismo",
@@ -771,6 +860,7 @@ export default {
         label: {
           fr: "Calme",
           en: "Cool",
+          de: "Besonnenheit",
           ru: "Хладнокровие",
           pl: "Opanowanie",
           es: "Frialdad",
@@ -783,6 +873,7 @@ export default {
         label: {
           fr: "Charme",
           en: "Charm",
+          de: "Charme",
           ru: "Обаяние",
           pl: "Charyzma",
           es: "Carisma",
@@ -795,6 +886,7 @@ export default {
         label: {
           fr: "Chevaucher",
           en: "Ride",
+          de: "Reiten",
           ru: "Верховая езда",
           pl: "Jeździectwo",
           es: "Montar",
@@ -807,6 +899,7 @@ export default {
         label: {
           fr: "Commandement",
           en: "Leadership",
+          de: "Anführen",
           ru: "Лидерство",
           pl: "Dowodzenie",
           es: "Mando",
@@ -819,6 +912,7 @@ export default {
         label: {
           fr: "Conduite d&apos;attelage",
           en: "Drive",
+          de: "Fahren",
           ru: "Вождение",
           pl: "Powożenie",
           es: "Conducir",
@@ -831,6 +925,7 @@ export default {
         label: {
           fr: "Corps à corps (base)",
           en: "Melee (Basic)",
+          de: "Nahkampf (Standard)",
           ru: "Рукопашный бой (осн.)",
           pl: "Broń Biała (Podstawowa)",
           es: "A cuerpo (Básica)",
@@ -843,6 +938,7 @@ export default {
         label: {
           fr: "Corps à corps",
           en: "Melee",
+          de: "Nahkampf",
           ru: "Рукопашный бой",
           pl: "Broń Biała",
           es: "Cuerpo a cuerpo",
@@ -855,6 +951,7 @@ export default {
         label: {
           fr: "Discrétion",
           en: "Stealth",
+          de: "Schleichen",
           ru: "Скрытность",
           pl: "Skradanie",
           es: "M. Silencioso",
@@ -867,6 +964,7 @@ export default {
         label: {
           fr: "Divertissement",
           en: "Entertain",
+          de: "Unterhalten",
           ru: "Артистизм",
           pl: "Występy",
           es: "Animar",
@@ -879,6 +977,7 @@ export default {
         label: {
           fr: "Emprise animaux",
           en: "Charm Animal",
+          de: "Tiere bezirzen",
           ru: "Усмирение животных",
           pl: "Oswajanie",
           es: "Encantar Animales",
@@ -891,6 +990,7 @@ export default {
         label: {
           fr: "Escalade",
           en: "Climb",
+          de: "Klettern",
           ru: "Лазание",
           pl: "Wspinaczka",
           es: "Escalar",
@@ -903,6 +1003,7 @@ export default {
         label: {
           fr: "Esquive",
           en: "Dodge",
+          de: "Ausweichen",
           ru: "Уклонение",
           pl: "Unik",
           es: "Esquivar",
@@ -915,6 +1016,7 @@ export default {
         label: {
           fr: "Intimidation",
           en: "Intimidate",
+          de: "Einschüchtern",
           ru: "Запугивание",
           pl: "Zastraszanie",
           es: "Intimidar",
@@ -927,6 +1029,7 @@ export default {
         label: {
           fr: "Intuition",
           en: "Intuition",
+          de: "Intuition",
           ru: "Интуиция",
           pl: "Intuicja",
           es: "Intuición",
@@ -939,6 +1042,7 @@ export default {
         label: {
           fr: "Marchandage",
           en: "Haggle",
+          de: "Feilschen",
           ru: "Торговля",
           pl: "Targowanie",
           es: "Regatear",
@@ -951,6 +1055,7 @@ export default {
         label: {
           fr: "Orientation",
           en: "Navigation",
+          de: "Navigation",
           ru: "Ориентирование",
           pl: "Nawigacja",
           es: "Orientación",
@@ -963,6 +1068,7 @@ export default {
         label: {
           fr: "Pari",
           en: "Gamble",
+          de: "Glücksspiel",
           ru: "Азартные игры",
           pl: "Hazard",
           es: "Jugar",
@@ -975,6 +1081,7 @@ export default {
         label: {
           fr: "Perception",
           en: "Perception",
+          de: "Wahrnehmung",
           ru: "Наблюдательность",
           pl: "Percepcja",
           es: "Percepción",
@@ -987,6 +1094,7 @@ export default {
         label: {
           fr: "Ragot",
           en: "Gossip",
+          de: "Klatsch",
           ru: "Сплетничество",
           pl: "Plotkowanie",
           es: "Cotillear",
@@ -999,6 +1107,7 @@ export default {
         label: {
           fr: "Ramer",
           en: "Row",
+          de: "Rudern",
           ru: "Гребля",
           pl: "Wioślarstwo",
           es: "Remar",
@@ -1011,6 +1120,7 @@ export default {
         label: {
           fr: "Résistance",
           en: "Endurance",
+          de: "Ausdauer",
           ru: "Стойкость",
           pl: "Odporność",
           es: "Aguante",
@@ -1023,6 +1133,7 @@ export default {
         label: {
           fr: "Résistance à l&apos;alcool",
           en: "Consume Alcohol",
+          de: "Zechen",
           ru: "Кутеж",
           pl: "Mocna głowa",
           es: "Consumir Alcohol",
@@ -1035,6 +1146,7 @@ export default {
         label: {
           fr: "Subordination",
           en: "Bribery",
+          de: "Bestechen",
           ru: "Подкуп",
           pl: "Przekupstwo",
           es: "Sobornar",
@@ -1047,6 +1159,7 @@ export default {
         label: {
           fr: "Survie en extérieur",
           en: "Outdoor Survival",
+          de: "Überleben",
           ru: "Выживание",
           pl: "Sztuka Przetrwania",
           es: "Supervivencia",
@@ -1057,6 +1170,7 @@ export default {
     basedOnCharac: {
       fr: "Caractéristique de base",
       en: "Based on characteristic",
+      de: "Zugrunde liegender Spielwert",
       ru: "На основе характеристик",
       pl: "Podstawa",
       es: "Basada en Característica",
@@ -1067,6 +1181,7 @@ export default {
     title: {
       fr: "Talents",
       en: "Talents",
+      de: "Talente",
       ru: "Таланты",
       pl: "Talenty",
       es: "Talentos",
@@ -1075,6 +1190,7 @@ export default {
     name: {
       fr: "Nom du talent",
       en: "Talent Name",
+      de: "Talentname",
       ru: "Талант",
       pl: "Talent",
       es: "Nombre del Talento",
@@ -1083,6 +1199,7 @@ export default {
     taken: {
       fr: "Nombre de fois pris",
       en: "Times Taken",
+      de: "Talentstufe",
       ru: "Уровень",
       pl: "Poziom talentu",
       es: "Veces Adquirido",
@@ -1091,6 +1208,7 @@ export default {
     takenAbbr: {
       fr: "Nbre pris",
       en: "Taken",
+      de: "Stufe",
       ru: "Уровень",
       pl: "Poziom",
       es: "Adq.",
@@ -1099,6 +1217,7 @@ export default {
     desc: {
       fr: "Description",
       en: "Description",
+      de: "Beschreibung",
       ru: "Описание",
       pl: "Opis",
       es: "Descripción",
@@ -1107,6 +1226,7 @@ export default {
     highlight: {
       fr: "Surligner ce talent",
       en: "Highlight this talent",
+      de: "Dieses Talent hervorheben",
       ru: "Подсветить талант",
       pl: "Oznacz ten talent",
       es: "Resaltar este talento",
@@ -1117,6 +1237,7 @@ export default {
     title: {
       fr: "Ambitions",
       en: "Ambitions",
+      de: "Ziele",
       ru: "Амбиции",
       pl: "Ambicje",
       es: "Ambiciones",
@@ -1125,6 +1246,7 @@ export default {
     short: {
       fr: "À court terme",
       en: "Short Term",
+      de: "Kurzfristig",
       ru: "Краткосрочная",
       pl: "Ambicja krótkoterminowa",
       es: "Corto Plazo",
@@ -1133,6 +1255,7 @@ export default {
     long: {
       fr: "À long terme",
       en: "Long Term",
+      de: "Langfristig",
       ru: "Долгосрочная",
       pl: "Ambicja długoterminowa",
       es: "Largo Plazo",
@@ -1143,6 +1266,7 @@ export default {
     title: {
       fr: "Groupe",
       en: "Party",
+      de: "Gruppe",
       ru: "Команда",
       pl: "Drużyna",
       es: "Grupo",
@@ -1151,6 +1275,7 @@ export default {
     name: {
       fr: "Nom du groupe",
       en: "Party Name",
+      de: "Gruppenname",
       ru: "Название команды",
       pl: "Nazwa drużyny",
       es: "Nombre del Grupo",
@@ -1159,6 +1284,7 @@ export default {
     short: {
       fr: "À court terme",
       en: "Short Term",
+      de: "Kurzfristig",
       ru: "Краткосрочная амбиция",
       pl: "Ambicja drużynowa krótkoterminowa",
       es: "Corto Plazo",
@@ -1167,6 +1293,7 @@ export default {
     long: {
       fr: "À long terme",
       en: "Long Term",
+      de: "Langfristig",
       ru: "Долгосрочная амбиция",
       pl: "Ambicja drużynowa długoterminowa",
       es: "Largo Plazo",
@@ -1175,6 +1302,7 @@ export default {
     members: {
       fr: "Membres",
       en: "Members",
+      de: "Mitglieder",
       ru: "Члены команды",
       pl: "Członkowie drużyny",
       es: "Miembros",
@@ -1185,6 +1313,7 @@ export default {
     title: {
       fr: "Armure",
       en: "Armour",
+      de: "Rüstung",
       ru: "Броня",
       pl: "Pancerz",
       es: "Armadura",
@@ -1193,6 +1322,7 @@ export default {
     name: {
       fr: "Nom",
       en: "Name",
+      de: "Name",
       ru: "Название",
       pl: "Nazwa",
       es: "Nombre",
@@ -1201,6 +1331,7 @@ export default {
     locations: {
       fr: "Localisation",
       en: "Locations",
+      de: "Trefferzone",
       ru: "Зоны попадания",
       pl: "Lokacja",
       es: "Ubicaciones",
@@ -1209,6 +1340,7 @@ export default {
     encumbrance: {
       fr: "Encombrement",
       en: "Encumbrance",
+      de: "Traglastpunkte",
       ru: "Вес",
       pl: "Obciążenie",
       es: "Impedimenta",
@@ -1217,6 +1349,7 @@ export default {
     encumbranceAbbr: {
       fr: "Enc",
       en: "Enc",
+      de: "TP",
       ru: "Вес",
       pl: "Obc",
       es: "Imp.",
@@ -1225,6 +1358,7 @@ export default {
     points: {
       fr: "Points d&apos;armure",
       en: "Armour Points",
+      de: "Rüstungspunkte",
       ru: "Класс брони",
       pl: "Punkty Pancerza",
       es: "Puntos de Armadura",
@@ -1233,6 +1367,7 @@ export default {
     pointsAbbr: {
       fr: "PA",
       en: "AP",
+      de: "RP",
       ru: "КБ",
       pl: "PP",
       es: "PA",
@@ -1241,6 +1376,7 @@ export default {
     qualities: {
       fr: "Atouts/Défauts",
       en: "Qualities",
+      de: "Qualitäten",
       ru: "Качества",
       pl: "Cechy",
       es: "Cualidades",
@@ -1249,6 +1385,7 @@ export default {
     worn: {
       fr: "Porté",
       en: "Worn",
+      de: "Getragen",
       ru: "Снаряжен",
       pl: "Założony",
       es: "Equipada",
@@ -1259,6 +1396,7 @@ export default {
     title: {
       fr: "Points d&apos;armure (PA)",
       en: "Armour Points (AP)",
+      de: "Rüstungspunkte (RP)",
       ru: "Класс брони (КБ)",
       pl: "Punkty Pancerza (PP)",
       es: "Puntos de Armadura (PA)",
@@ -1267,6 +1405,7 @@ export default {
     head: {
       fr: "Tête",
       en: "Head",
+      de: "Kopf",
       ru: "Голова",
       pl: "Głowa",
       es: "Cabeza",
@@ -1275,6 +1414,7 @@ export default {
     rightArm: {
       fr: "Bras fort",
       en: "Right Arm",
+      de: "Rechter Arm",
       ru: "Правая рука",
       pl: "Prawa ręka",
       es: "Brazo Derecho",
@@ -1283,6 +1423,7 @@ export default {
     leftArm: {
       fr: "Bras faible",
       en: "Left Arm",
+      de: "Linker Arm",
       ru: "Левая рука",
       pl: "Lewa ręka",
       es: "Brazo Izquierdo",
@@ -1291,6 +1432,7 @@ export default {
     body: {
       fr: "Corps",
       en: "Body",
+      de: "Körper",
       ru: "Торс",
       pl: "Korpus",
       es: "Cuerpo",
@@ -1299,6 +1441,7 @@ export default {
     rightLeg: {
       fr: "Jambe droite",
       en: "Right Leg",
+      de: "Rechtes Bein",
       ru: "Правая нога",
       pl: "Prawa noga",
       es: "Pierna Derecha",
@@ -1307,6 +1450,7 @@ export default {
     leftLeg: {
       fr: "Jambe gauche",
       en: "Left Leg",
+      de: "Linkes Bein",
       ru: "Левая нога",
       pl: "Lewa noga",
       es: "Pierna Izquierda",
@@ -1315,6 +1459,7 @@ export default {
     shield: {
       fr: "Bouclier",
       en: "Shield",
+      de: "Schild",
       ru: "Щит",
       pl: "Tarcza",
       es: "Escudo",
@@ -1325,6 +1470,7 @@ export default {
     title: {
       fr: "Blessures",
       en: "Wounds",
+      de: "Lebenspunkte",
       ru: "Здоровье",
       pl: "Żywotność",
       es: "Heridas",
@@ -1333,6 +1479,7 @@ export default {
     strengthBonus: {
       fr: "Bonus de Force",
       en: "Strength Bonus",
+      de: "Stärkebonus",
       ru: "Рейтинг Силы",
       pl: "Bonus z Siły",
       es: "Bonificador de Fuerza",
@@ -1341,6 +1488,7 @@ export default {
     strengthBonusAbbr: {
       fr: "BF",
       en: "SB",
+      de: "STB",
       ru: "РС",
       pl: "BS",
       es: "BF",
@@ -1349,6 +1497,7 @@ export default {
     toughnessBonus: {
       fr: "Bonus de d&apos;Endurance fois deux",
       en: "Toughness Bonus times two",
+      de: "Doppelter Widerstandsbonus",
       ru: "Рейтинг Выносилвости помноженный на два",
       pl: "Podwojony bonus z Wytrzymałości",
       es: "Bonificador de Resistencia (x2)",
@@ -1357,6 +1506,7 @@ export default {
     toughnessBonusAbbr: {
       fr: "BEx2",
       en: "TBx2",
+      de: "WIB×2",
       ru: "РВх2",
       pl: "BWtx2",
       es: "BRx2",
@@ -1365,6 +1515,7 @@ export default {
     willPowerBonus: {
       fr: "Bonus de Force Mentale",
       en: "Will Power Bonus",
+      de: "Willenskraftbonus",
       ru: "Рейтинг Силы Воли",
       pl: "Bonus z Siły Woli",
       es: "Bonificador de Voluntad",
@@ -1373,6 +1524,7 @@ export default {
     willPowerBonusAbbr: {
       fr: "BFM",
       en: "WPB",
+      de: "WKB",
       ru: "РСВ",
       pl: "BSW",
       es: "BV",
@@ -1381,6 +1533,7 @@ export default {
     hardy: {
       fr: "Niveau Dur à cuire",
       en: "Hardy level",
+      de: "Robustheit",
       ru: "Здоровяк (ур.)",
       pl: "Twardziel (Poz)",
       es: "Recio",
@@ -1389,6 +1542,7 @@ export default {
     hardyLabel: {
       fr: "Niveau du talent Dur à cuire",
       en: "Hardy Talent level",
+      de: "Stufe des Talents Robustheit",
       ru: "Уровень таланта Здоровяк",
       pl: "Poziom talentu Twardziel",
       es: "Nivel del Talento Recio",
@@ -1397,6 +1551,7 @@ export default {
     current: {
       fr: "Points de blessure actuels",
       en: "Current wounds",
+      de: "Aktuelle Lebenspunkte",
       ru: "Пункты здоровья",
       pl: "Aktualne rany",
       es: "Heridas",
@@ -1407,6 +1562,7 @@ export default {
     title: {
       fr: "Possessions",
       en: "Trappings",
+      de: "Ausrüstung",
       ru: "Имущество",
       pl: "Wyposażenie",
       es: "Accesorios",
@@ -1415,6 +1571,7 @@ export default {
     name: {
       fr: "Nom",
       en: "Name",
+      de: "Name",
       ru: "Название",
       pl: "Nazwa",
       es: "Nombre",
@@ -1423,6 +1580,7 @@ export default {
     encumbrance: {
       fr: "Encombrement",
       en: "Encumbrance",
+      de: "Traglastpunkte",
       ru: "Вес",
       pl: "Obiążenie",
       es: "Impedimenta",
@@ -1431,6 +1589,7 @@ export default {
     encumbranceAbbr: {
       fr: "Enc",
       en: "Enc",
+      de: "TP",
       ru: "Вес",
       pl: "Obc",
       es: "Imp.",
@@ -1439,6 +1598,7 @@ export default {
     worn: {
       fr: "Porté",
       en: "Worn",
+      de: "Getragen",
       ru: "Снаряжен",
       pl: "Założone",
       es: "Equipado",
@@ -1449,6 +1609,7 @@ export default {
     title: {
       fr: "Encombrement",
       en: "Encumbrance",
+      de: "Traglast",
       ru: "Вес",
       pl: "Obiążenie",
       es: "Impedimenta",
@@ -1457,6 +1618,7 @@ export default {
     weapons: {
       fr: "Armes",
       en: "Weapons",
+      de: "Waffen",
       ru: "Оружие",
       pl: "Broń",
       es: "Armas",
@@ -1465,6 +1627,7 @@ export default {
     armour: {
       fr: "Armures",
       en: "Armour",
+      de: "Rüstung",
       ru: "Броня",
       pl: "Pancerz",
       es: "Armaduras",
@@ -1473,6 +1636,7 @@ export default {
     trappings: {
       fr: "Possessions",
       en: "Trappings",
+      de: "Ausrüstung",
       ru: "Имущество",
       pl: "Wyposażenie",
       es: "Accesorios",
@@ -1481,6 +1645,7 @@ export default {
     max: {
       fr: "Encombrement maximum",
       en: "Maximum Encumbrance",
+      de: "Maximale Traglastpunkte",
       ru: "Максимальное значение веса",
       pl: "Maksymalne Obciążenie",
       es: "Impedimenta Máxima",
@@ -1489,6 +1654,7 @@ export default {
     maxAbbr: {
       fr: "Enc. max",
       en: "Max Enc.",
+      de: "Max. TP",
       ru: "Макс вес",
       pl: "Max Obc",
       es: "Imp. Máx.",
@@ -1497,6 +1663,7 @@ export default {
     total: {
       fr: "Total",
       en: "Total",
+      de: "Gesamt",
       ru: "Общий вес",
       pl: "Suma",
       es: "Total",
@@ -1506,6 +1673,7 @@ export default {
       title: {
         fr: "Pas de pénalité",
         en: "No penalty",
+        de: "Kein Abzug",
         ru: "Без штрафов",
         pl: "Kara",
         es: "Sin penalización",
@@ -1516,6 +1684,7 @@ export default {
       title: {
         fr: "Surchargé Niv. 1",
         en: "Overburdened Lvl 1",
+        de: "Überladen (Stufe 1)",
         ru: "Перегружен Ур. 1",
         pl: "Przeciążony Poz 1",
         es: "Sobrecargado Nivel 1",
@@ -1524,6 +1693,7 @@ export default {
       p1: {
         fr: "-1 mouvement (Min: 3)",
         en: "-1 Movement (Min: 3)",
+        de: "−1 Bewegung (mindestens 3)",
         ru: "-1 Перемещение (Мин: 3)",
         pl: "-1 Szybkość (Min: 3)",
         es: "-1 Movimiento (Mín: 3)",
@@ -1532,6 +1702,7 @@ export default {
       p2: {
         fr: "-10 en agilité",
         en: "-10 Agility",
+        de: "−10 Gewandtheit",
         ru: "-10 Ловкость",
         pl: "-10 Zwinność",
         es: "-10 a Agilidad",
@@ -1540,6 +1711,7 @@ export default {
       p3: {
         fr: "+1 fatigue du voyage",
         en: "+1 Travel Fatigue",
+        de: "+1 Erschöpft bei Reisen",
         ru: "+1 усталость",
         pl: "+1 Zmęczenie podróżą",
         es: "+1 a Fatiga por Viaje",
@@ -1550,6 +1722,7 @@ export default {
       title: {
         fr: "Surchargé Niv. 2",
         en: "Overburdened Lvl 2",
+        de: "Überladen (Stufe 2)",
         ru: "Перегружен Ур. 2",
         pl: "Przeciążony Poz 2",
         es: "Sobrecargado Nivel 2",
@@ -1558,6 +1731,7 @@ export default {
       p1: {
         fr: "-2 mouvement (Min: 3)",
         en: "-2 Movement (Min: 3)",
+        de: "−2 Bewegung (mindestens 3)",
         ru: "-2 Перемещение (Мин: 3)",
         pl: "-2 Szybkość (Min: 3)",
         es: "-2 Movimiento (Mín: 3)",
@@ -1566,6 +1740,7 @@ export default {
       p2: {
         fr: "-20 en agilité",
         en: "-20 Agility",
+        de: "−20 Gewandtheit",
         ru: "-20 Ловкость",
         pl: "-20 Zwinność",
         es: "-20 a Agilidad",
@@ -1574,6 +1749,7 @@ export default {
       p3: {
         fr: "+2 fatigue du voyage",
         en: "+2 Travel Fatigue",
+        de: "+2 Erschöpft bei Reisen",
         ru: "+2 Усталось",
         pl: "+2 Zmęczenie podróżą",
         es: "+2 a Fatiga por Viaje",
@@ -1584,6 +1760,7 @@ export default {
       title: {
         fr: "Surchargé Niv. 3",
         en: "Overburdened Lvl 3",
+        de: "Überladen (Stufe 3)",
         ru: "Перегружен Ур 3",
         pl: "Przeciążony Poz 3",
         es: "Sobrecargado Nivel 3",
@@ -1592,6 +1769,7 @@ export default {
       p1: {
         fr: "Vous ne pouvez plus vous déplacer",
         en: "You&apos;re not moving",
+        de: "Keine Bewegung möglich",
         ru: "Без движения",
         pl: "Nie możesz się poruszać",
         es: "No puedes moverte",
@@ -1603,6 +1781,7 @@ export default {
     title: {
       fr: "Richesses",
       en: "Wealth",
+      de: "Vermögen",
       ru: "Деньги",
       pl: "Zamożność",
       es: "Riqueza",
@@ -1611,6 +1790,7 @@ export default {
     copper: {
       fr: "Sous de cuivre",
       en: "Brass Pennies",
+      de: "Messinggroschen",
       ru: "Медные Пенни",
       pl: "Brązowe Pensy",
       es: "Peniques de Bronce",
@@ -1619,6 +1799,7 @@ export default {
     copperAbbr: {
       fr: "sc",
       en: "D",
+      de: "G",
       ru: "Медь",
       pl: "P",
       es: "P",
@@ -1627,6 +1808,7 @@ export default {
     silver: {
       fr: "Pistoles d&apos;argent",
       en: "Silver Schilings",
+      de: "Silberschillinge",
       ru: "Серебряные Шиллинги",
       pl: "Srebrne Szylingi",
       es: "Chelines de Plata",
@@ -1635,6 +1817,7 @@ export default {
     silverAbbr: {
       fr: "/-",
       en: "SS",
+      de: "S",
       ru: "Серебро",
       pl: "S",
       es: "CP",
@@ -1643,6 +1826,7 @@ export default {
     gold: {
       fr: "Couronnes d&apos;or",
       en: "Gold Crowns",
+      de: "Goldkronen",
       ru: "Золотые Кроны",
       pl: "Złote Korony",
       es: "Coronas de Oro",
@@ -1651,6 +1835,7 @@ export default {
     goldAbbr: {
       fr: "CO",
       en: "GC",
+      de: "GK",
       ru: "Золото",
       pl: "ZK",
       es: "CO",
@@ -1659,6 +1844,7 @@ export default {
     change: {
       fr: "1CO = 20/- = 240sc",
       en: "1GC = 20SS = 240D",
+      de: "1 GK = 20 S = 240 G",
       ru: "1 Золотой = 20 Серебряных = 240 Медных",
       pl: "1ZK = 20S = 240P",
       es: "1CO = 20CP = 240P",
@@ -1669,6 +1855,7 @@ export default {
     title: {
       fr: "Psychologie",
       en: "Psychology",
+      de: "Psychologie",
       ru: "Психология",
       pl: "Psychologia",
       es: "Psicología",
@@ -1679,6 +1866,7 @@ export default {
     title: {
       fr: "Corruption et mutation",
       en: "Corruption & mutation",
+      de: "Korrumpierung &amp; Mutation",
       ru: "Скверна и Мутации",
       pl: "Zepsucie i Mutacje",
       es: "Corrupción y Mutaciones",
@@ -1687,6 +1875,7 @@ export default {
     threshold: {
       fr: "Seuil",
       en: "Threshold",
+      de: "Schwellenwert",
       ru: "Порог",
       pl: "Limit",
       es: "Límite",
@@ -1695,6 +1884,7 @@ export default {
     points: {
       fr: "Points de corruption",
       en: "Current Corruption",
+      de: "Aktuelle Korrumpierung",
       ru: "Очки скверны",
       pl: "Punkty Zepsucia",
       es: "Puntos de Corrupción",
@@ -1703,6 +1893,7 @@ export default {
     mutations: {
       fr: "Mutations",
       en: "Mutations",
+      de: "Mutationen",
       ru: "Мутации",
       pl: "Mutacje",
       es: "Mutaciones",
@@ -1713,6 +1904,7 @@ export default {
     title: {
       fr: "Armes",
       en: "Weapons",
+      de: "Waffen",
       ru: "Оружие",
       pl: "Broń",
       es: "Armas",
@@ -1721,6 +1913,7 @@ export default {
     name: {
       fr: "Nom",
       en: "Name",
+      de: "Name",
       ru: "Название",
       pl: "Nazwa",
       es: "Nombre",
@@ -1729,6 +1922,7 @@ export default {
     group: {
       fr: "Groupe",
       en: "Group",
+      de: "Gruppe",
       ru: "Тип",
       pl: "Kategoria",
       es: "Grupo",
@@ -1737,6 +1931,7 @@ export default {
     encumbrance: {
       fr: "Encombrement",
       en: "Encumbrance",
+      de: "Traglastpunkte",
       ru: "Вес",
       pl: "Obiążenie",
       es: "Impedimenta",
@@ -1745,6 +1940,7 @@ export default {
     encumbranceAbbr: {
       fr: "Enc",
       en: "Enc",
+      de: "TP",
       ru: "Вес",
       pl: "Obc",
       es: "Imp.",
@@ -1753,6 +1949,7 @@ export default {
     range: {
       fr: "Portée/Allonge",
       en: "Range/Reach",
+      de: "Reichweite/Länge",
       ru: "Длина/Дальность",
       pl: "Zasięg",
       es: "Alcance/Rango",
@@ -1761,6 +1958,7 @@ export default {
     damage: {
       fr: "Dégâts",
       en: "Damage",
+      de: "Schaden",
       ru: "Урон",
       pl: "Obrażenia",
       es: "Daño",
@@ -1769,6 +1967,7 @@ export default {
     qualities: {
       fr: "Atouts/Défauts",
       en: "Qualities",
+      de: "Qualitäten",
       ru: "Качества",
       pl: "Cechy",
       es: "Cualidades",
@@ -1777,6 +1976,7 @@ export default {
     worn: {
       fr: "Porté",
       en: "Worn",
+      de: "Getragen",
       ru: "Снаряжен",
       pl: "Wyposażona",
       es: "Equipada",
@@ -1787,6 +1987,7 @@ export default {
     title: {
       fr: "Sorts et prières",
       en: "Spells & Prayers",
+      de: "Zauber und Gebete",
       ru: "Заклинания и Молитвы",
       pl: "Czary i Modlitwy",
       es: "Hechizos y Plegarias",
@@ -1795,6 +1996,7 @@ export default {
     name: {
       fr: "Nom",
       en: "Name",
+      de: "Name",
       ru: "Название",
       pl: "Nazwa",
       es: "Nombre",
@@ -1803,6 +2005,7 @@ export default {
     cn: {
       fr: "Niveau d&apos;incantation",
       en: "Cast Number",
+      de: "Zauberwert",
       ru: "Порог Сотворения",
       pl: "Poziom Czaru",
       es: "Nivel de Lanzamiento",
@@ -1811,6 +2014,7 @@ export default {
     cnAbbr: {
       fr: "NI",
       en: "CN",
+      de: "ZW",
       ru: "ПС",
       pl: "PC",
       es: "NL",
@@ -1819,6 +2023,7 @@ export default {
     range: {
       fr: "Portée",
       en: "Range",
+      de: "Reichweite",
       ru: "Дальность",
       pl: "Zasięg",
       es: "Rango",
@@ -1827,6 +2032,7 @@ export default {
     target: {
       fr: "Cible",
       en: "Target",
+      de: "Ziel",
       ru: "Цель",
       pl: "Cel",
       es: "Objetivo",
@@ -1835,6 +2041,7 @@ export default {
     duration: {
       fr: "Durée",
       en: "Duration",
+      de: "Dauer",
       ru: "Длительность",
       pl: "Czas trwania",
       es: "Duración",
@@ -1843,6 +2050,7 @@ export default {
     effects: {
       fr: "Effets",
       en: "Effect",
+      de: "Effekt",
       ru: "Эффект",
       pl: "Efekt",
       es: "Efecto",
@@ -1851,6 +2059,7 @@ export default {
     sin: {
       fr: "Péché",
       en: "Sin",
+      de: "Sünde",
       ru: "Грех",
       pl: "Punkty Grzechu",
       es: "Pecado",
@@ -1858,9 +2067,28 @@ export default {
     },
   },
   settings: {
+    languages: {
+      fr: "Choisir la langue",
+      en: "Choose language",
+      de: "Sprache auswählen",
+      ru: "Выбрать язык",
+      pl: "Wybierz język",
+      es: "Elegir idioma",
+      it: "Scegli la lingua",
+    },
+    source: {
+      fr: "Code source sur GitHub",
+      en: "Source code on GitHub",
+      de: "Quellcode auf GitHub",
+      ru: "Исходный код на GitHub",
+      pl: "Kod źródłowy w serwisie GitHub",
+      es: "Código fuente en GitHub",
+      it: "Codice sorgente su GitHub",
+    },
     title: {
       fr: "Paramètres",
       en: "Settings",
+      de: "Einstellungen",
       ru: "Настройки",
       pl: "Ustawienia",
       es: "Ajustes",
@@ -1869,6 +2097,7 @@ export default {
     close: {
       fr: "Fermer",
       en: "Close",
+      de: "Schließen",
       ru: "Закрыть",
       pl: "Zamknij",
       es: "Cerrar",
@@ -1877,6 +2106,7 @@ export default {
     open: {
       fr: "Ouvrir les paramètres",
       en: "Open settings",
+      de: "Einstellungen öffnen",
       ru: "Открыть настройки",
       pl: "Otwórz ustawienia",
       es: "Abrir ajustes",
@@ -1886,6 +2116,7 @@ export default {
       title: {
         fr: "Choisir mon thème",
         en: "Choose my theme",
+        de: "Farbschema",
         ru: "Выбрать оформление",
         pl: "Wybierz motyw",
         es: "Elegir mi tema",
@@ -1894,6 +2125,7 @@ export default {
       light: {
         fr: "Clair",
         en: "Light",
+        de: "Hell",
         ru: "Светлая",
         pl: "Jasny",
         es: "Claro",
@@ -1902,6 +2134,7 @@ export default {
       dark: {
         fr: "Foncé",
         en: "Dark",
+        de: "Dunkel",
         ru: "Темная",
         pl: "Ciemny",
         es: "Oscuro",
@@ -1910,6 +2143,7 @@ export default {
       auto: {
         fr: "Auto",
         en: "Auto",
+        de: "Automatisch",
         ru: "Автоматически",
         pl: "Auto",
         es: "Auto",
@@ -1918,6 +2152,7 @@ export default {
       notice: {
         fr: 'Le choix "auto" s&apos;affichera selon la préférence paramétrée dans votre système d&apos;exploitation.',
         en: "Auto option will rely on your operating system&apos;s settings.",
+        de: "Im automatischen Modus gilt das Farbschema deines Systems.",
         ru: "Автоматическое оформление будет зависеть от настроек системы.",
         pl: "Opcja 'auto' jest zależna od ustawienia w systemie operacyjnym.",
         es: 'La opción "Auto" se basará en la configuración de su sistema operativo.',
@@ -1928,6 +2163,7 @@ export default {
       title: {
         fr: "Gestion des données",
         en: "Data management",
+        de: "Charakterdaten",
         ru: "Управление данными",
         pl: "Zarządzanie danymi",
         es: "Gestión de datos",
@@ -1938,6 +2174,7 @@ export default {
       title: {
         fr: "Exporter mes données locales",
         en: "Export my local data",
+        de: "Charakter exportieren",
         ru: "Экспорт локальный данных",
         pl: "Eksportuj dane",
         es: "Exportar mis datos locales",
@@ -1946,6 +2183,7 @@ export default {
       button: {
         fr: "Télécharger mes données",
         en: "Download my data",
+        de: "JSON herunterladen",
         ru: "Скачать мои данные",
         pl: "Pobierz dane",
         es: "Descargar mis datos",
@@ -1954,6 +2192,7 @@ export default {
       notice: {
         fr: "Le fichier d&apos;export sera au format <strong>.json</strong>.<br>Les données locales ne seront pas supprimées.",
         en: "The export file will have a <strong>.json</strong> format.<br>Local data will not be deleted.",
+        de: "Speichere deinen Charakter als <strong>.json</strong>-Datei. Du kannst sie weitergeben oder später wieder importieren.",
         ru: "Данные будут сохранены в формате <strong>.json</strong>.<br>Локальные даные не будут удалены.",
         pl: "Eksportujesz dane do formatu <strong>.json</strong>. Dane nie zostaną usunięte z przeglądarki.",
         es: "El archivo de exportación tendrá formato <strong>.json</strong>.<br>Los datos locales no serán eliminados.",
@@ -1964,6 +2203,7 @@ export default {
       title: {
         fr: "Supprimer mes données locales",
         en: "Clear my local data",
+        de: "Lokale Charakterdaten löschen",
         ru: "Очистить мои локальные данные",
         pl: "Wyczyść moje lokalne dane",
         es: "Borrar mis datos locales",
@@ -1972,6 +2212,7 @@ export default {
       button: {
         fr: "Supprimer",
         en: "Clear",
+        de: "Löschen",
         ru: "Удалить",
         pl: "Usuń",
         es: "Borrar",
@@ -1980,6 +2221,7 @@ export default {
       notice: {
         fr: "⚠️ Cette action est irréversible. Pensez à faire une sauvegarde avant !",
         en: "⚠️ This action cannot be undone. Do a backup first!",
+        de: "⚠️ Das Löschen ist endgültig. Lade vorher eine Sicherung herunter.",
         ru: "⚠️ Это действие не может быть отменено. Сначала сделайте резервную копию!",
         pl: "⚠️ Tego działania nie można cofnąć. Najpierw zrób kopię zapasową!",
         es: "⚠️ Esta acción es irreversible. ¡Considere hacer una copia de seguridad primero!",
@@ -1990,6 +2232,7 @@ export default {
       title: {
         fr: "Import mes données",
         en: "Import my data",
+        de: "Charakter importieren",
         ru: "Импортировать мои данные",
         pl: "Importuj dane",
         es: "Importar mis datos",
@@ -1998,6 +2241,7 @@ export default {
       button: {
         fr: "Envoyer",
         en: "Send",
+        de: "JSON importieren",
         ru: "Отправить",
         pl: "Wyślij",
         es: "Enviar",
@@ -2006,6 +2250,7 @@ export default {
       notice: {
         fr: "⚠️ Importer des données écrasera toute donnée actuellement enregistrée localement.",
         en: "⚠️ Importing data will overwrite any already existing local data.",
+        de: "⚠️ Beim Import werden vorhandene Werte überschrieben, wenn die Datei neue Werte für dieselben Felder enthält.",
         ru: "⚠️ Импорт данных перезапишет существующие локальные данные.",
         pl: "⚠️ Importowanie danych nadpisze obecnie zapisane dane w przeglądarce.",
         es: "⚠️ Importar datos sobrescribirá cualquier dato actualmente guardado localmente.",
@@ -2014,6 +2259,7 @@ export default {
       success: {
         fr: "Données importées. 🎉",
         en: "Data imported. 🎉",
+        de: "Charakterdaten importiert.",
         ru: "Данные импортированы. 🎉",
         pl: "Dane zaimportowane. 🎉",
         es: "Datos importados. 🎉",
@@ -2022,6 +2268,7 @@ export default {
       errorEmpty: {
         fr: "Aucun fichier selectionné.",
         en: "No file selected",
+        de: "Wähle eine Datei aus.",
         ru: "Файл не выбран",
         pl: "Nie wybrano żadnego pliku",
         es: "Ningún archivo seleccionado.",
@@ -2030,6 +2277,7 @@ export default {
       errorFile: {
         fr: "Le fichier doit être un fichier JSON.",
         en: "The data file must be a JSON file",
+        de: "Wähle eine JSON-Datei aus.",
         ru: "Формат файла с данными должен быть JSON",
         pl: "Plik danych musi być w formacie JSON.",
         es: "El archivo de datos debe ser un archivo JSON.",
@@ -2038,6 +2286,7 @@ export default {
       error: {
         fr: "Une erreur est survenue. Vérifiez que vous avez bien fourni un fichier JSON provenant de l&apos;app et, le cas échéant, contactez l&apos;administrateur.",
         en: "An error occurred. Check that you have provided a JSON file from the app and, if so, contact the admin.",
+        de: "Die Datei konnte nicht gelesen werden. Wähle eine JSON-Sicherung aus dem Charakterbogen.",
         ru: "Произошла ошибка. Проверьте что вы предоставили файл из этого приложения в формате JSON, если все корректно - свяжитесь с администрацией.",
         pl: "Wystąpił błąd. Sprawdź, czy wybrałeś plik eksportowany z aplikacji. Jeżeli tak, skontaktuj się z administratorem.",
         es: "Ha ocurrido un error. Compruebe que ha proporcionado un archivo JSON de la aplicación y, si es el caso, contacte al administrador.",
@@ -2048,6 +2297,7 @@ export default {
       title: {
         fr: "Version",
         en: "Version",
+        de: "Version",
         ru: "Версия",
         pl: "Wersja",
         es: "Versión",
@@ -2056,6 +2306,7 @@ export default {
       desc: {
         fr: "Version actuelle :",
         en: "Current version:",
+        de: "Aktuelle Version",
         ru: "Текущая версия:",
         pl: "Aktualna wersja:",
         es: "Versión actual:",
@@ -2064,6 +2315,7 @@ export default {
       more: {
         fr: "Cliquez sur le lien dessous pour plus d&apos;informations",
         en: "Click on the link below for more information",
+        de: "Details zu den Änderungen",
         ru: "Чтобы ознакомиться с подробностями нажмите на ссылку ниже",
         pl: "Kliknij w poniższy link po więcej informacji",
         es: "Haga clic en el enlace de abajo para más información",
@@ -2072,6 +2324,7 @@ export default {
       link: {
         fr: "Lire le CHANGELOG.md (en anglais)",
         en: "Read the CHANGELOG.md",
+        de: "Änderungsprotokoll öffnen",
         ru: "Прочитать CHANGELOG.md (янгл. язык)",
         pl: "Przeczytaj plik CHANGELOG.md (po angielsku)",
         es: "Leer el CHANGELOG.md (en inglés)",

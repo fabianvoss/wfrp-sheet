@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## Deutsche Fassung
+
+- Die Startseite und der Charakterbogen sind auf Deutsch verfügbar. Die Startseite öffnet standardmäßig auf Deutsch.
+- Die Website lässt sich als öffentlicher Fork über GitHub Actions auf GitHub Pages veröffentlichen.
+- Der Browser speichert die Angaben pro Website-Projekt. JSON-Sicherungen aus dem Original lassen sich weiterhin einlesen.
+
 ## [2.5.0] - 2025-12-01
 
 ### Added

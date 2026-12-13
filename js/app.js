@@ -1,4 +1,7 @@
 document.addEventListener("DOMContentLoaded", (event) => {
+  const storagePrefix = `wfrp-sheet:${new URL("../", document.baseURI).pathname}:`;
+  const baseTitle = document.title;
+
   setTheme();
 
   checkStorage();
@@ -115,7 +118,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
 
         // and add new rows from storage
         let i = 0;
-        while (localStorage.getItem(`${type}-name-${i}`)) {
+        while (getItem(`${type}-name-${i}`)) {
           addNewRow(tbody, i + 1);
           i++;
         }
@@ -126,17 +129,14 @@ document.addEventListener("DOMContentLoaded", (event) => {
         ".page input, .page select, #theme input"
       );
       await inputs.forEach((input) => {
-        const item = localStorage.getItem(input.name);
+        const item = getItem(input.name);
 
         if (input.type === "radio") {
           if (input.value === item) {
             input.checked = true;
           }
-        } else if (
-          input.type === "checkbox" &&
-          (item === "true" || item === "on")
-        ) {
-          input.checked = true;
+        } else if (input.type === "checkbox") {
+          input.checked = item === "true" || item === "on";
         } else {
           input.value = item ?? null;
         }
@@ -163,7 +163,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
 
   // Sets the theme
   function setTheme(event) {
-    const stored = localStorage.getItem("color-scheme") ?? "";
+    const stored = getItem("color-scheme") ?? "";
     const value = event !== undefined ? event.target.value : stored;
     if (value === "light") {
       document.body.classList.add("light");
@@ -177,17 +177,22 @@ document.addEventListener("DOMContentLoaded", (event) => {
     }
   }
 
-  // Add entry to storage
-  function setItem(key, value) {
-    if (typeof value === "boolean") {
-      value = value.toString();
-    }
-    localStorage.setItem(key, value);
+  function getItem(key) {
+    return localStorage.getItem(storagePrefix + key);
   }
 
-  // Remove entry from storage
+  function storedKeys() {
+    return Object.keys(localStorage)
+      .filter((key) => key.startsWith(storagePrefix))
+      .map((key) => key.slice(storagePrefix.length));
+  }
+
+  function setItem(key, value) {
+    localStorage.setItem(storagePrefix + key, value);
+  }
+
   function removeItem(key) {
-    localStorage.removeItem(key);
+    localStorage.removeItem(storagePrefix + key);
   }
 
   // Store data from simple inputs
@@ -447,11 +452,8 @@ document.addEventListener("DOMContentLoaded", (event) => {
   }
 
   function updateTitle() {
-    if (localStorage.getItem("name")) {
-      const base = document.title;
-      const name = localStorage.getItem("name");
-      document.title = `${name} - ${base}`;
-    }
+    const name = getItem("name");
+    document.title = name ? `${name} - ${baseTitle}` : baseTitle;
   }
 
   function disableRemoveButton() {
@@ -518,26 +520,25 @@ document.addEventListener("DOMContentLoaded", (event) => {
     inputs.forEach((input) => {
       const currentKey = input.name;
       const newKey = currentKey.replace(/-\d+$/, `-${newIndex}`);
-      setItem(newKey, localStorage.getItem(currentKey));
+      setItem(newKey, getItem(currentKey));
       removeItem(currentKey);
     });
   }
 
   function clearData() {
-    const theme = localStorage.getItem("color-scheme") ?? "";
-    localStorage.clear()
-    localStorage.setItem('color-scheme', theme);
+    for (const key of storedKeys()) {
+      if (key !== "color-scheme") removeItem(key);
+    }
     fillFromStorage();
   }
 
   function exportData() {
-    const data = JSON.stringify(localStorage);
+    const data = JSON.stringify(Object.fromEntries(storedKeys().map((key) => [key, getItem(key)])));
     const today = new Date();
     const date = `${today.getFullYear()}-${
       today.getMonth() + 1
     }-${today.getDate()}`;
-    const name = localStorage.name ? localStorage.name.split(" ").join("_") :
-      "unknown_character";
+    const name = (getItem("name") || "wfrp-character").replaceAll(" ", "_");
     const link = document.createElement("a");
 
     link.href = URL.createObjectURL(
@@ -561,20 +562,23 @@ document.addEventListener("DOMContentLoaded", (event) => {
 
     if (!selectedFile) {
       errorMessageEmpty.removeAttribute("hidden");
-    } else if (selectedFile.type !== "application/json") {
+    } else if (selectedFile.type !== "application/json" && !/\.json$/i.test(selectedFile.name)) {
       fileInput.value = "";
       errorMessageFile.removeAttribute("hidden");
     } else {
-      const raw = await selectedFile.text();
+      let data;
       try {
-        data = JSON.parse(raw);
+        data = JSON.parse(await selectedFile.text());
+        if (!data || typeof data !== "object" || Array.isArray(data)) {
+          throw new Error("Expected a character backup object");
+        }
       } catch (e) {
         console.error(e);
         errorMessage.removeAttribute("hidden");
         return;
       }
-      for (const key in data) {
-        localStorage.setItem(key, data[key]);
+      for (const [key, value] of Object.entries(data)) {
+        if (typeof value === "string") setItem(key, value);
       }
       fillFromStorage();
       setTheme();

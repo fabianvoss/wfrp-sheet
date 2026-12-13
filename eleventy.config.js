@@ -2,6 +2,8 @@ import { EleventyI18nPlugin } from "@11ty/eleventy";
 import i18n from 'eleventy-plugin-i18n';
 import translations from './src/_data/i18n.js';
 
+const pathPrefix = process.env.PAGES_BASE_PATH ?? "/wfrp-sheet/";
+
 const geti18nCollection = (config, options) => {
   options.locale.forEach((locale) => {
     config.addCollection(locale, (collectionApi) => {
@@ -9,7 +11,7 @@ const geti18nCollection = (config, options) => {
       arr.sort((a, b) => {
         const aText = a.label[locale].toLowerCase();
         const bText = b.label[locale].toLowerCase();
-        return aText.localeCompare(bText);
+        return aText.localeCompare(bText, locale === "de" ? "de" : undefined);
       });
       return arr;
     });
@@ -18,7 +20,7 @@ const geti18nCollection = (config, options) => {
 
 export default async function (eleventyConfig) {
   eleventyConfig.addPlugin(EleventyI18nPlugin, {
-    defaultLanguage: "en",
+    defaultLanguage: "de",
   });
   eleventyConfig.addPlugin(i18n, {
     translations,
@@ -30,7 +32,7 @@ export default async function (eleventyConfig) {
     },
   });
   eleventyConfig.addPlugin(geti18nCollection, {
-    locale: ["en", "fr", "ru", "pl", "es", "it"],
+    locale: ["de", "en", "fr", "ru", "pl", "es", "it"],
   });
 
   eleventyConfig.addPassthroughCopy("img");
@@ -51,7 +53,7 @@ export default async function (eleventyConfig) {
       input: "src",
       output: "dist",
     },
-    pathPrefix: "/wfrp-sheet/",
+    pathPrefix,
   };
 };
 
@@ -79,5 +81,5 @@ export const config = {
   // it will transform any absolute URLs in your HTML to include this
   // folder name and does **not** affect where things go in the output folder.
 
-  pathPrefix: "/wfrp-sheet/",
+  pathPrefix,
 };

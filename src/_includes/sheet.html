@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ 'title' | i18n }}</title>
+  <meta name="description" content="{{ 'desc' | i18n }}">
   <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
@@ -12,10 +13,8 @@
   <meta name="msapplication-TileColor" content="#b7b7b7">
   <meta name="theme-color" content="#b7b7b7">
   <meta property="og:title" content="{{ 'title' | i18n }}">
-  <meta property="og:description" content="An online tool to help you manage your Warhammer Fantasy Role Play game&apos;s character sheet">
+  <meta property="og:description" content="{{ 'desc' | i18n }}">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://gooz.github.io/wfrp-sheet/android-chrome-192x192.png">
-  <meta property="og:url" content="https://gooz.github.io/wfrp-sheet/">
   <link rel="stylesheet" href="../css/app.css">
 </head>
 <body>
@@ -1380,7 +1379,7 @@
           </div>
           <div>
             <h3 id="import-db-label">{{ 'settings.import.title' | i18n }}</h3>
-            <input type="file" name="import-db" id="import-db" aria-labelledBy="import-db-label">
+            <input type="file" name="import-db" id="import-db" accept=".json,application/json" aria-labelledby="import-db-label">
             <button type="button" class="data-button" id="import-button">{{ 'settings.import.button' | i18n }}</button>
             <p hidden class="error" id="import-db-error-empty">{{ 'settings.import.errorEmpty' | i18n }}</p>
             <p hidden class="error" id="import-db-error-file">{{ 'settings.import.errorFile' | i18n }}</p>
@@ -1399,7 +1398,8 @@
           <h2>{{ 'settings.version.title' | i18n }}</h2>
           <p>{{ 'settings.version.desc' | i18n }} <strong>{{pkg.version}}</strong></p>
           <p>{{ 'settings.version.more' | i18n }}</p>
-          <p><a class="button" href="https://github.com/GoOz/wfrp-sheet/blob/main/CHANGELOG.md">{{ 'settings.version.link' | i18n }}</a></p>
+          <p><a class="button" href="{{ site.sourceUrl }}/blob/main/CHANGELOG.md">{{ 'settings.version.link' | i18n }}</a></p>
+          <p><a href="../#{{ locale }}">{{ 'settings.languages' | i18n }}</a> · <a href="{{ site.sourceUrl }}">{{ 'settings.source' | i18n }}</a></p>
         </div>
       </fieldset>
     </div>

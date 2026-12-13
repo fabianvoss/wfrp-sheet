@@ -6,14 +6,25 @@ test.use({ viewport: { width: 1180, height: 740 } });
 test('has title', async ({ page }) => {
   await page.goto('./wfrp-sheet/');
 
-  await expect(page).toHaveTitle("Warhammer Fantasy Role Play's character sheet");
+  await expect(page).toHaveTitle("Warhammer Fantasy Roleplay – Charakterbogen");
 });
 
-test('displays english content by default', async ({ page }) => {
+test('displays German by default and opens the German sheet', async ({ page }) => {
+  await page.goto('./wfrp-sheet/');
+
+  await expect(page.locator('html')).toHaveAttribute('lang', 'de');
+  await expect(page.getByRole('link', { name: 'Deutsch' })).toHaveAttribute('aria-current', 'true');
+  await page.getByRole('link', { name: 'Charakterbogen öffnen' }).click();
+  await expect(page).toHaveURL('./wfrp-sheet/de/');
+  await expect(page.locator('#skills-title')).toHaveText('Grundfähigkeiten');
+});
+
+test('displays English after switching languages', async ({ page }) => {
   await page.goto('./wfrp-sheet/');
 
   // Get english tab
   const tab = await page.getByRole('link', { name: 'English version' });
+  await tab.click();
 
   await page.evaluate(() => document.fonts.ready);
 
@@ -24,6 +35,7 @@ test('displays english content by default', async ({ page }) => {
 
 test('link to character sheet in english', async ({ page }) => {
   await page.goto('./wfrp-sheet/');
+  await page.getByRole('link', { name: 'English version' }).click();
 
   // Click the english sheet link.
   await page.getByRole('link', { name: 'See the character sheet' }).click();

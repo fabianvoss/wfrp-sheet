@@ -1,6 +1,25 @@
 [![GitHub license](https://badgen.net/github/license/GoOz/wfrp-sheet)](https://github.com/GoOz/wfrp-sheet/blob/main/LICENSE) [![GitHub release](https://img.shields.io/github/release/GoOz/wfrp-sheet.svg)](https://github.com/GoOz/wfrp-sheet/releases/) ![Build](https://github.com/gooz/wfrp-sheet/actions/workflows/build.yml/badge.svg) [![Online](https://img.shields.io/badge/Github.io-online-green.svg)](https://gooz.github.io/wfrp-sheet/)
 
-# Warhammer Fantasy RolePlay (4th edition) sheet
+# Warhammer Fantasy Roleplay – Charakterbogen (4. Edition)
+
+Deutsche Fassung des [Originalbogens von GoOz](https://github.com/GoOz/wfrp-sheet) unter der [GNU AGPL v3](LICENSE). Die Spielbegriffe orientieren sich am [deutschen Charakterbogen von Ulisses Spiele](https://ulisses-spiele.de/wp-content/uploads/2022/10/WarhammerFantasy_Charakterbogen.pdf).
+
+## Charakter ausfüllen und sichern
+
+Auf der Startseite führt **Charakterbogen öffnen** zur deutschen Fassung. Über die Sprachauswahl sind auch die sechs anderen Fassungen erreichbar. Die Angaben zu einem Charakter werden im jeweiligen Browser gespeichert und stehen dort in allen Sprachfassungen zur Verfügung.
+
+Öffne über das Zahnrad oben rechts die **Einstellungen**. Unter **Charakterdaten** kannst du mit **JSON herunterladen** eine Sicherung speichern oder mit **JSON importieren** eine vorhandene Sicherung öffnen. Das funktioniert auch mit JSON-Dateien vom Originalbogen. Beim Import überschreiben Werte aus der Datei die entsprechenden Felder.
+
+## Auf GitHub Pages veröffentlichen
+
+1. Übernimm die Änderungen in den `main`-Branch eines öffentlichen Forks. Ein kostenloses GitHub-Konto reicht aus.
+2. Wähle im Fork unter **Settings → Pages → Build and deployment → Source** den Eintrag **GitHub Actions**. Falls GitHub die Workflows des Forks zunächst deaktiviert, aktiviere sie im Tab **Actions**.
+3. Starte unter **Actions → Deploy to GitHub Pages → Run workflow** den ersten Build. Danach veröffentlicht jeder Push auf `main` automatisch. Die Veröffentlichungsadresse steht unter **Settings → Pages**.
+
+Für eine lokale Vorschau installierst du mit `npm ci` die Abhängigkeiten und startest `npm run start`. Der Bogen ist dann unter [localhost:8080/wfrp-sheet/](http://localhost:8080/wfrp-sheet/) erreichbar. `npm run build` erzeugt die statischen Dateien im Ordner `dist`.
+
+## Originaldokumentation
+
 An online tool to help you manage your **Warhammer Fantasy Role Play** game's character sheet
 
 ## Screenshots
